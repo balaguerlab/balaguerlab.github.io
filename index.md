@@ -78,7 +78,7 @@
 
 Our focus is on computational neuroscience. We devise machine-learning approaches and computational models for understanding neural dynamics underlying cognition, through close collaborations with human and animal neurophysiology labs. 
 <br/>
-Along this line, we analyse multi-electrode array recordings and biophysical models embedded in ambient Hilbert spaces underlying temporal patterns of collective neuronal activity. We also develop mesoscopic models of the auditory cortex based on neuroimaging data, operating at larger spatial scales. Current research directions also include Affect Detection models leveraging behavioural and physiological responses. In addition, we are partners in multiple Deep Learning and applied Data Science projects.
+We analyse multi-electrode array recordings and biophysical models embedded in ambient Hilbert spaces underlying temporal patterns of collective neuronal activity. We also develop mesoscopic models of the auditory cortex based on neuroimaging data, operating at larger spatial scales. Current research directions also include Affect Detection models leveraging behavioural and physiological responses. In addition, we are partners in multiple Deep Learning, Data Science and applied Mathematics projects.
 
 #### Featured recent publications
 
@@ -95,7 +95,7 @@ Along this line, we analyse multi-electrode array recordings and biophysical mod
 
 #### More information and papers
 
-[<img width="88" src="/Bournemouth University logo - 600 ppi.png">](https://staffprofiles.bournemouth.ac.uk/display/eb-ballester)&nbsp;&nbsp;&nbsp;[Bournemouth University Staff Profile](https://staffprofiles.bournemouth.ac.uk/display/eb-ballester)
+[<img width="98" src="/Bournemouth University logo - 600 ppi.png">](https://staffprofiles.bournemouth.ac.uk/display/eb-ballester)&nbsp;&nbsp;&nbsp;[Bournemouth University Staff Profile](https://staffprofiles.bournemouth.ac.uk/display/eb-ballester)
 
 [<img width="68" src="/10608 BU Research Centre Logos - INRC PORTRAIT RGB WEB V3.0.jpg">](https://www.bournemouth.ac.uk/research/centres-institutes/interdisciplinary-neuroscience-research-centre)&nbsp;&nbsp;[Interdisciplinary Neuroscience Research Centre (INRC) at Bournemouth University](https://www.bournemouth.ac.uk/research/centres-institutes/interdisciplinary-neuroscience-research-centre)
 
