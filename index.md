@@ -95,7 +95,7 @@ We analyse multi-electrode array recordings and biophysical models embedded in a
 
 #### More information and papers
 
-[<img width="98" src="/Bournemouth University logo - 600 ppi.png">](https://staffprofiles.bournemouth.ac.uk/display/eb-ballester)&nbsp;&nbsp;&nbsp;[Bournemouth University Staff Profile](https://staffprofiles.bournemouth.ac.uk/display/eb-ballester)
+[<img width="108" src="/Bournemouth University logo - 600 ppi.png">](https://staffprofiles.bournemouth.ac.uk/display/eb-ballester)&nbsp;&nbsp;&nbsp;[Bournemouth University Staff Profile](https://staffprofiles.bournemouth.ac.uk/display/eb-ballester)
 
 [<img width="68" src="/10608 BU Research Centre Logos - INRC PORTRAIT RGB WEB V3.0.jpg">](https://www.bournemouth.ac.uk/research/centres-institutes/interdisciplinary-neuroscience-research-centre)&nbsp;&nbsp;[Interdisciplinary Neuroscience Research Centre (INRC) at Bournemouth University](https://www.bournemouth.ac.uk/research/centres-institutes/interdisciplinary-neuroscience-research-centre)
 
