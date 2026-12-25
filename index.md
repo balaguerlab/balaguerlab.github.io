@@ -76,9 +76,9 @@
 
 ## Balaguer-Ballester lab
 
-Our focus is on computational neuroscience. We devise machine-learning approaches and computational models for understanding neural dynamics underlying cognition, through close collaborations with human and animal neurophysiology labs. 
+Our focus is computational neuroscience, theoretical and applied machine learning. We devise probabilistic machine learning approaches and computational models for understanding neural dynamics, through collaborations with behavioural, neurophysiological and theoretical labs. 
 <br/>
-We analyse multi-electrode array recordings and biophysical models embedded in ambient Hilbert spaces underlying temporal patterns of collective neuronal activity. We also develop mesoscopic models of the auditory cortex based on neuroimaging data, operating at larger spatial scales. Current research directions also include Affect Detection models leveraging behavioural and physiological responses. In addition, we are partners in multiple Deep Learning, Data Science and applied Mathematics projects.
+For instance, we analysed multi-electrode array recordings in animals and biophysical models underlying temporal patterns of collective neuronal activity. At a large spatial scale, we developed mesoscopic models of the auditory cortex based on human neuroimaging data. Current research directions also include affect detection leveraging behavioural and physiological responses. In addition, we contribute to Deep Learning, Data Science and applied Mathematics projects.
 
 #### Featured recent publications
 
